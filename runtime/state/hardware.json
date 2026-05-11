@@ -1,0 +1,18 @@
+{
+  "os": "Windows",
+  "arch": "AMD64",
+  "nvidia_gpus": [
+    {
+      "name": "NVIDIA GeForce RTX 5090",
+      "vram_mb": 32607,
+      "compute_capability": "12.0"
+    }
+  ],
+  "apple_silicon": null,
+  "cpu": {
+    "cores": 24,
+    "avx2": false,
+    "avx512": false,
+    "ram_gb": 0
+  }
+}

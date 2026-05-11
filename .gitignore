@@ -1,0 +1,6 @@
+shared/*
+!shared/**/
+shared/models/gguf/
+venv/
+.git/
+*.gguf
